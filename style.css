@@ -9079,3 +9079,111 @@ a#imprimirBoleto {
    }
 
 }
+
+/* Rastreio do pedido */
+
+
+/* CARD DE RASTREAMENTO / RESGATE */
+
+#mostrarAcompanhamento {
+   margin-top: 10px;
+   width: 100%;
+   display: flex!important;
+}
+
+#mostrarAcompanhamento .gb-tracking-card {
+   display: flex;
+   align-items: center;
+   gap: 28px;
+   width: 100%;
+   box-sizing: border-box;
+   padding: 12px 16px;
+   background: #fff;
+   border: 1px solid #d8d8d8;
+   border-radius: 14px;
+   color: #000;
+}
+
+/* NUMERAÇÃO */
+
+#mostrarAcompanhamento .gb-tracking-number {
+display: flex;
+   flex-direction: column;
+   flex-shrink: 0;
+   font-family: monospace;
+   font-size: 16px;
+   font-weight: 600;
+   line-height: 0.94;
+   letter-spacing: 3px;
+   color: #f20d22;
+}
+
+/* TEXTOS */
+
+#mostrarAcompanhamento .gb-tracking-content {
+   flex: 1;
+   min-width: 0;
+}
+
+#mostrarAcompanhamento .gb-tracking-title {
+     color: #000;
+   font-size: 16px;
+   font-weight: 500;
+   line-height: 1.35;
+   margin-bottom: 0;
+}
+
+#mostrarAcompanhamento .gb-tracking-description {
+   color: #999;
+   font-size: 14px;
+   line-height: 1.4;
+}
+
+#mostrarAcompanhamento .gb-tracking-tutorial {
+   color: #fff;
+   text-decoration: underline;
+   text-underline-offset: 3px;
+}
+
+#mostrarAcompanhamento .gb-tracking-button svg {
+   flex-shrink: 0;
+}
+
+/* MOBILE */
+
+@media (max-width: 767px) {
+   #mostrarAcompanhamento .gb-tracking-card {
+       flex-wrap: wrap;
+       gap: 15px;
+       padding: 20px;
+   }
+
+   #mostrarAcompanhamento .gb-tracking-number {
+       font-size: 28px;
+   }
+
+   #mostrarAcompanhamento .gb-tracking-content {
+       flex: 1;
+   }
+
+   #mostrarAcompanhamento .gb-tracking-title {
+       font-size: 16px;
+   }
+
+   #mostrarAcompanhamento .gb-tracking-description {
+       font-size: 14px;
+   }
+
+   #mostrarAcompanhamento .gb-tracking-button {
+       width: 100%;
+       min-height: 54px;
+       font-size: 17px;
+       padding: 12px 18px;
+   }
+}
+
+
+.pagina-pedido .caixa-dados .span5.text-right {
+   display: flex;
+   justify-content: flex-end;
+}
