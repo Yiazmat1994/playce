@@ -1126,6 +1126,9 @@ updateBuyLink();
         `);
     }
 
+    $('.append-share-fav').before($('.produto-itens'));
+
+
     if ($('.produto .principal > .acoes-produto .add-cart-product').length === 0) {
         $('.produto .principal > .acoes-produto .comprar .botao.principal').clone().text('Adicionar ao carrinho').addClass('add-cart-product botao-comprar-ajax').appendTo($('.produto .principal > .acoes-produto'));
     }
