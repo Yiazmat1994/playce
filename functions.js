@@ -1021,7 +1021,8 @@ $(document).on('click', '.btn-mais', function() {
             }
         })(10); // Tenta até 10 vezes, com intervalo de 100ms
         
-        $('.filter-container ul.dropdown-menu.pull-right').prepend(`<i class="close-filter"></i>`)
+        $('.filter-container ul.dropdown-menu.pull-right').prepend(`<i class="close-filter"></i>`);
+        $('.konfidency-reviews-summary').after($('.produto-itens'));
     } // fecha o else do mobile
 
 // Input de quantidade no carrinho (página de produto)
