@@ -1887,79 +1887,79 @@ $('#principal-konfidency').append('<div class="konfidency-store-review" data-typ
 
 // Código para mostrar o card de acompanhamento/rastreio de pedido
 
-$(document).ready(function () {
-    const $container = $('#mostrarAcompanhamento');
+// $(document).ready(function () {
+//     const $container = $('#mostrarAcompanhamento');
 
-    if (!$container.length) return;
+//     if (!$container.length) return;
 
-    const trackingUrl = $container.find('fieldset strong').first().text().trim();
+//     const trackingUrl = $container.find('fieldset strong').first().text().trim();
 
-    if (!trackingUrl) return;
+//     if (!trackingUrl) return;
 
-    // Configure aqui o endereço do tutorial
-    const tutorialUrl = '';
+//     // Configure aqui o endereço do tutorial
+//     const tutorialUrl = '';
 
-    const $card = $('<div>', {
-        class: 'gb-tracking-card'
-    });
+//     const $card = $('<div>', {
+//         class: 'gb-tracking-card'
+//     });
 
-    const $number = $('<div>', {
-        class: 'gb-tracking-number'
-    }).append(
-        $('<span>').text('01'),
-        $('<span>').text('10')
-    );
+//     const $number = $('<div>', {
+//         class: 'gb-tracking-number'
+//     }).append(
+//         $('<span>').text('01'),
+//         $('<span>').text('10')
+//     );
 
-    const $content = $('<div>', {
-        class: 'gb-tracking-content'
-    });
+//     const $content = $('<div>', {
+//         class: 'gb-tracking-content'
+//     });
 
-    const $title = $('<div>', {
-        class: 'gb-tracking-title'
-    }).text('Clique no botão ao lado para resgatar o código');
+//     const $title = $('<div>', {
+//         class: 'gb-tracking-title'
+//     }).text('Clique no botão ao lado para resgatar o código');
 
-    const $description = $('<div>', {
-        class: 'gb-tracking-description'
-    });
+//     const $description = $('<div>', {
+//         class: 'gb-tracking-description'
+//     });
 
-    $description.append(
-        document.createTextNode('Caso fique com dúvida acesse o ')
-    );
+//     $description.append(
+//         document.createTextNode('Caso fique com dúvida acesse o ')
+//     );
 
-    const $tutorial = $('<a>', {
-        class: 'gb-tracking-tutorial',
-        text: 'tutorial de resgate.'
-    });
+//     const $tutorial = $('<a>', {
+//         class: 'gb-tracking-tutorial',
+//         text: 'tutorial de resgate.'
+//     });
 
-    if (tutorialUrl) {
-        $tutorial.attr({
-            href: tutorialUrl,
-            target: '_blank',
-            rel: 'noopener noreferrer'
-        });
-    }
+//     if (tutorialUrl) {
+//         $tutorial.attr({
+//             href: tutorialUrl,
+//             target: '_blank',
+//             rel: 'noopener noreferrer'
+//         });
+//     }
 
-    $description.append($tutorial);
+//     $description.append($tutorial);
 
-    $content.append($title, $description);
+//     $content.append($title, $description);
 
-    const $button = $('<a>', {
-        class: 'gb-tracking-button botao principal',
-        href: trackingUrl,
-        target: '_blank',
-        rel: 'noopener noreferrer'
-    });
+//     const $button = $('<a>', {
+//         class: 'gb-tracking-button botao principal',
+//         href: trackingUrl,
+//         target: '_blank',
+//         rel: 'noopener noreferrer'
+//     });
 
-    $button.append(
-        $('<span>', {
-            class: 'gb-tracking-button-text',
-            text: 'Resgatar código'
-        })
-    );
+//     $button.append(
+//         $('<span>', {
+//             class: 'gb-tracking-button-text',
+//             text: 'Resgatar código'
+//         })
+//     );
 
-    $card.append($number, $content, $button);
+//     $card.append($number, $content, $button);
 
-    $container.find('fieldset').replaceWith($card);
+//     $container.find('fieldset').replaceWith($card);
     
-    $('.pagina-pedido .abas-conteudo > .caixa-dados:first-child').before($('#mostrarAcompanhamento'));
-});
+//     $('.pagina-pedido .abas-conteudo > .caixa-dados:first-child').before($('#mostrarAcompanhamento'));
+// });
