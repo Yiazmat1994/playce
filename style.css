@@ -9082,7 +9082,7 @@ a#imprimirBoleto {
 
 @media screen and (max-width: 768px) {
    .pagina-pedido .caixa-dados .span5.text-right {
-      justify-content: flex-start;
+      justify-content: flex-start!important;
       padding: 0 0 20px;
   }
 }
