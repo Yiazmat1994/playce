@@ -9198,3 +9198,41 @@ display: flex;
    flex-direction: column;
    gap: 10px;
 }
+
+/* Aviso pedido em processamento */
+
+.mensagem-fila-envio {
+   display: flex;
+   align-items: center;
+   gap: 12px;
+   padding: 16px 20px;
+   margin-bottom: 20px;
+   background: #f0f8ff;
+   border: 1px solid #cfe5f7;
+   border-radius: 8px;
+   color: #245477;
+}
+
+.mensagem-fila-envio-icone {
+   font-size: 26px;
+   flex-shrink: 0;
+}
+
+.mensagem-fila-envio strong {
+   display: block;
+   font-size: 15px;
+   margin-bottom: 4px;
+}
+
+.mensagem-fila-envio p {
+   margin: 0;
+   font-size: 13px;
+   line-height: 1.5;
+}
+
+@media (max-width: 767px) {
+   .mensagem-fila-envio {
+       padding: 14px;
+       align-items: flex-start;
+   }
+}

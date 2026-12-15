@@ -1963,3 +1963,48 @@ $('#principal-konfidency').append('<div class="konfidency-store-review" data-typ
     
 //     $('.pagina-pedido .abas-conteudo > .caixa-dados:first-child').before($('#mostrarAcompanhamento'));
 // });
+
+// Aviso envio em processamento
+$(function () {
+
+    function verificarPedido() {
+
+        var status = $('.caixa-info').text();
+
+        var titulo = $('h2.titulo.cor-secundaria').first();
+
+        if (
+            /Situação:\s*Pedido Pago/i.test(status) &&
+            titulo.length &&
+            !$('.mensagem-fila-envio').length
+        ) {
+
+            titulo.before(`
+                <div class="mensagem-fila-envio">
+                    <span class="mensagem-fila-envio-icone">📦</span>
+                    <div>
+                        <strong>Seu pedido está na fila de envio!</strong>
+                        <p>Não se preocupe, estamos trabalhando para enviar seu código o mais rápido possível.</p>
+                    </div>
+                </div>
+            `);
+
+        }
+    }
+
+    // Verifica também se os elementos são carregados posteriormente
+    var tentativas = 0;
+
+    var intervalo = setInterval(function () {
+
+        verificarPedido();
+
+        tentativas++;
+
+        if ($('.mensagem-fila-envio').length || tentativas >= 20) {
+            clearInterval(intervalo);
+        }
+
+    }, 500);
+
+});
