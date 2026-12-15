@@ -2008,3 +2008,58 @@ $(function () {
     }, 500);
 
 });
+
+
+$(function () {
+
+    function verificarPedido() {
+
+        var status = $('.caixa-info').text();
+
+        var titulo = $('h2.titulo.cor-secundaria').first();
+
+        var codigoVisivel = $('.cn-redeem-code').is(':visible');
+
+        var avisoExistente = $('.mensagem-fila-envio');
+
+        // Verifica se o pedido foi entregue
+        var pedidoEntregue = /Situação:\s*Pedido Entregue/i.test(status);
+
+        // Se não for entregue ou o código estiver visível, remove o aviso
+        if (!pedidoEntregue || codigoVisivel) {
+            avisoExistente.remove();
+            return;
+        }
+
+        // Evita duplicar o aviso
+        if (!avisoExistente.length && titulo.length) {
+
+            titulo.before(`
+					    <div class="mensagem-fila-envio">
+					        <span class="mensagem-fila-envio-icone">✉️</span>
+					        <div>
+					            <strong>Seu pedido foi entregue por e-mail!</strong>
+					            <p>Enviamos o código do seu produto para o e-mail cadastrado na compra. Verifique sua caixa de entrada e também a pasta de spam ou lixo eletrônico.</p>
+					        </div>
+					    </div>
+					`);
+
+        }
+    }
+
+    // Verifica inicialmente e acompanha alterações na página
+    var tentativas = 0;
+
+    var intervalo = setInterval(function () {
+
+        verificarPedido();
+
+        tentativas++;
+
+        if (tentativas >= 20) {
+            clearInterval(intervalo);
+        }
+
+    }, 500);
+
+});
